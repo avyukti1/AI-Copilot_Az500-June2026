@@ -1,0 +1,10 @@
+2026-06-12T08:44:10Z INFO deployment build=2026.06.12.4 status=started
+2026-06-12T08:45:22Z INFO service=invoice-api status=healthy
+2026-06-12T08:47:05Z WARN service=invoice-api msg="retrying payment callback" invoice=INV-001
+2026-06-12T08:49:31Z ERROR service=invoice-api msg="unsupported operand type(s) for *: 'str' and 'str'" invoice=INV-002
+2026-06-12T08:50:03Z ERROR service=invoice-api msg="failed to write invoice output" path=/mnt/invoices/output.csv
+2026-06-12T08:51:18Z WARN service=worker queue_depth=18420 msg="queue depth above threshold"
+2026-06-12T08:52:00Z ERROR service=worker msg="poison message moved to dead-letter queue" invoice=INV-002
+2026-06-12T08:54:40Z INFO rollback build=2026.06.12.3 status=started
+2026-06-12T08:57:11Z INFO rollback build=2026.06.12.3 status=completed
+

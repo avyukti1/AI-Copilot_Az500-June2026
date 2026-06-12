@@ -1,0 +1,11 @@
+Subject: Urgent invoice automation issue
+
+Hi team,
+
+The new invoice automation failed during this morning's billing run. Finance says some totals look wrong and a few invoices did not export. Please fix it quickly, explain what happened in plain English, and send us a short deck we can show leadership.
+
+We need confidence this will not happen again.
+
+Thanks,
+Client Operations
+

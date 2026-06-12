@@ -1,0 +1,40 @@
+{
+  "service": "User Profile API",
+  "version": "1.0",
+  "baseUrl": "https://api.contoso.example/v1",
+  "resources": [
+    {
+      "name": "User",
+      "endpoint": "/users/{userId}",
+      "methods": [
+        {
+          "verb": "GET",
+          "description": "Fetch a user profile by id.",
+          "pathParameters": [{"name": "userId", "type": "string", "required": true}],
+          "responses": [{"status": 200, "body": "User"}, {"status": 404, "body": "Error"}]
+        },
+        {
+          "verb": "PATCH",
+          "description": "Update mutable profile fields.",
+          "pathParameters": [{"name": "userId", "type": "string", "required": true}],
+          "requestBody": {"displayName": "string", "timezone": "string", "phone": "string"},
+          "responses": [{"status": 200, "body": "User"}, {"status": 400, "body": "Error"}]
+        }
+      ]
+    }
+  ],
+  "models": {
+    "User": {
+      "userId": "string",
+      "displayName": "string",
+      "email": "string",
+      "timezone": "string",
+      "phone": "string"
+    },
+    "Error": {
+      "code": "string",
+      "message": "string"
+    }
+  }
+}
+

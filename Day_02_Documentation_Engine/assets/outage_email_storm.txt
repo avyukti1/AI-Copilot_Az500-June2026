@@ -1,0 +1,25 @@
+Subject: Checkout failures after deployment
+From: support@contoso.example
+Time: 08:53
+Customers report failed checkout attempts for enterprise tenants.
+
+Subject: Re: Checkout failures after deployment
+From: api-team@contoso.example
+Time: 08:58
+API p95 latency is above 8 seconds. Errors started after build 2026.06.12.4.
+
+Subject: Re: Checkout failures after deployment
+From: platform@contoso.example
+Time: 09:04
+Service Bus queue length is increasing quickly. Worker scale-out is not happening.
+
+Subject: Re: Checkout failures after deployment
+From: sre@contoso.example
+Time: 09:07
+KEDA auth secret expired yesterday. Trigger cannot authenticate to queue metrics.
+
+Subject: Re: Checkout failures after deployment
+From: release-manager@contoso.example
+Time: 09:12
+Rollback complete. Error rate is returning to normal.
+

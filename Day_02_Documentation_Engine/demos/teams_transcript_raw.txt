@@ -1,0 +1,10 @@
+09:02 Priya: API latency was high again after the 08:45 deployment.
+09:03 Mateo: I see Service Bus queue length jumped from 200 to 18,000.
+09:04 Nikhil: Worker pods did not scale because the KEDA trigger secret expired.
+09:05 Sara: Rollback started. ETA 10 minutes.
+09:08 Priya: Customer support reports checkout failures for enterprise tenants.
+09:12 Mateo: Rollback complete. Queue draining now.
+09:18 Nikhil: Need action item to rotate KEDA secrets automatically.
+09:19 Sara: Also add pre-deployment validation for scaling triggers.
+09:21 Priya: Post-mortem owner should be Mateo. Deadline tomorrow 3 PM.
+

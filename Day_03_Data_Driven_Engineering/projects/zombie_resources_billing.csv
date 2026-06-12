@@ -1,0 +1,8 @@
+resource_id,service,owner,environment,last_seen_days,cost_month_usd
+vm-prod-01,Virtual Machine,platform,prod,0,920
+disk-orphan-17,Managed Disk,unknown,dev,91,640
+pip-old-02,Public IP,unknown,test,120,38
+aks-nodepool-legacy,AKS,devops,dev,45,2100
+sql-reporting-old,Azure SQL,analytics,test,77,1800
+storage-logs-archive,Storage,sre,prod,1,220
+
